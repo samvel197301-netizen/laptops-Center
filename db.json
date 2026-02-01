@@ -1,0 +1,205 @@
+{
+  "users": [
+    {
+      "id": "28vd",
+      "username": "Admin",
+      "email": "admin@mail.ru",
+      "role": "admin",
+      "password": "Admin123@",
+      "blocked": false
+    },
+    {
+      "id": "2cc5",
+      "username": "PerniCzech",
+      "email": "samvel1973@seznam.cz",
+      "role": "user",
+      "password": "asAAS123@",
+      "deleted": false,
+      "blocked": false
+    },
+    {
+      "id": "3227",
+      "username": "sgdsfhsdh",
+      "email": "samfhvel1973@seznam.cds",
+      "role": "user",
+      "password": "YTGHFhg543@",
+      "deleted": false,
+      "blocked": false
+    }
+  ],
+  "products": [
+    {
+      "id": "3",
+      "name": "HP Spectre x360",
+      "price": 1299,
+      "specs": "i5, 8GB RAM, 256GB SSD, 2-in-1",
+      "images": [],
+      "category": "Mouse",
+      "isDeleted": false,
+      "likes": [],
+      "dislikes": []
+    },
+    {
+      "id": "OPzQFJ1",
+      "name": "Hisense Laptop",
+      "price": 123123,
+      "specs": "High performance laptop",
+      "images": [
+        "/uploadedImages/Products/OPzQFJ1/images-1764524987770-437291272.jpeg",
+        "/uploadedImages/Products/OPzQFJ1/images-1764524987772-110408203.jpeg",
+        "/uploadedImages/Products/OPzQFJ1/images-1764524987773-222719823.jpeg",
+        "/uploadedImages/Products/OPzQFJ1/images-1764524987773-695166299.jpeg"
+      ],
+      "category": "Laptop",
+      "isDeleted": false
+    },
+    {
+      "id": "C2cvORv",
+      "name": "Hisense PC",
+      "price": 123123,
+      "specs": "Desktop PC",
+      "images": [
+        "/uploadedImages/Products/C2cvORv/images-1764525077940-758047139.jpeg"
+      ],
+      "category": "Pc",
+      "isDeleted": false,
+      "likes": [
+        "PerniCzech"
+      ]
+    },
+    {
+      "id": "HW-bhop",
+      "name": "Gaming Keyboard",
+      "price": 12341324,
+      "specs": "Mechanical keyboard",
+      "images": [
+        "/uploadedImages/Products/HW-bhop/images-1764525092304-278396750.jpeg"
+      ],
+      "category": "Laptops",
+      "isDeleted": false
+    },
+    {
+      "id": "Kt85g5V",
+      "name": "Office Mouse",
+      "price": 124123,
+      "specs": "Wireless mouse",
+      "images": [
+        "/uploadedImages/Products/Kt85g5V/images-1764525168510-239235368.jpeg"
+      ],
+      "category": "Mouse",
+      "isDeleted": false
+    },
+    {
+      "id": "0Ue3sO8",
+      "name": "Gaming Mouse",
+      "price": 1324,
+      "specs": "RGB gaming mouse",
+      "images": [
+        "/uploadedImages/Products/0Ue3sO8/images-1764525213811-906489679.jpeg"
+      ],
+      "category": "Mouse",
+      "isDeleted": false
+    },
+    {
+      "id": "K22tjZP",
+      "name": "Gaming PC",
+      "price": 2352345,
+      "specs": "High-end gaming PC",
+      "images": [
+        "/uploadedImages/Products/K22tjZP/images-1764525269055-609727892.jpeg"
+      ],
+      "category": "Pc",
+      "isDeleted": false
+    },
+    {
+      "id": "1fddd1ad",
+      "name": "Pro Gaming Mouse",
+      "price": 23,
+      "specs": "10000 DPI gaming mouse",
+      "images": [
+        "/uploadedImages/Products/1fddd1ad-0eb8-4108-b6d2-7995fa71c617.jpeg"
+      ],
+      "category": "Mouse",
+      "isDeleted": false
+    },
+    {
+      "name": "aaaaaaaaaaaaaaaaaaaa",
+      "price": 12111111,
+      "specs": "asdasdsadasdasd",
+      "images": [
+        "/uploadedImages/Products/6yyJc-F/images-1765734630411-686521840.jpeg",
+        "/uploadedImages/Products/6yyJc-F/images-1765734630411-686521840.jpeg",
+        "/uploadedImages/Products/6yyJc-F/images-1765734630411-686521840.jpeg"
+      ],
+      "category": "Laptop",
+      "isDeleted": false,
+      "id": "6yyJc-F"
+    },
+    {
+      "name": "MSI Katana 15 HX (B14WFK-249XCZ) RTX 5060",
+      "price": 1300,
+      "specs": "fwfw",
+      "images": [
+        "/uploadedImages/Products/Ez8z4DC/images-1766601253551-69198233.jpg"
+      ],
+      "category": "PC",
+      "isDeleted": false,
+      "id": "Ez8z4DC"
+    },
+    {
+      "name": "Super Sako",
+      "price": 1111111111111111200,
+      "specs": "11111111111111",
+      "images": [
+        "/uploadedImages/Products/9quWkC4/images-1766601377517-305378082.jpg"
+      ],
+      "category": "Laptops",
+      "isDeleted": false,
+      "id": "9quWkC4"
+    },
+    {
+      "name": "MSI Katana 15 HX (B14WFK-249XCZ) RTX 5060",
+      "price": null,
+      "specs": "fwfw",
+      "images": [
+        "/uploadedImages/Products/tuHdOlr/images-1766601402877-278038156.jpg"
+      ],
+      "category": "PC",
+      "isDeleted": true,
+      "id": "tuHdOlr"
+    },
+    {
+      "name": "Super Sako",
+      "price": 135922,
+      "specs": "fwfw",
+      "images": [
+        "/uploadedImages/Products/m5B_ZNC/images-1766601480054-397192052.jpg"
+      ],
+      "category": "Laptops",
+      "isDeleted": false,
+      "id": "m5B_ZNC"
+    }
+  ],
+  "categories": [
+    {
+      "id": "25a3",
+      "name": "PC"
+    },
+    {
+      "name": "Laptops",
+      "id": "4HcpqRo"
+    },
+    {
+      "name": "Mouse",
+      "id": "0zPkLmN"
+    },
+    {
+      "name": "Laptops",
+      "id": "NKouRPt"
+    },
+    {
+      "name": "Headphones",
+      "id": "M15BD9z"
+    }
+  ]
+}
